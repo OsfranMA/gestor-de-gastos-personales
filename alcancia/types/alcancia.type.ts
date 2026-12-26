@@ -3,22 +3,23 @@ export type TipoCategoria = 'Comida' | 'Transporte' | 'Hogar/Servicios' | 'Salud
 export type TipoNiveles = 'Novato' | 'Aprendiz' | 'Ahorrador' | 'Constante' | 'Estratega' | 'Experto' | 'Maestro' | 'Élite' | 'Leyenda' | 'Gran Maestro de Finanzas';
 export type EstadoUI = 'idle' | 'cargando' | 'vacio' | 'error';
 
-interface Movimiento {
+export interface Movimiento {
     readonly id: string;
     monto: number;
     categoria: TipoCategoria | 'Ingreso';
     tipo: TipoMovimiento;
+    fecha: string;
     nota?: string; 
 };
 
-interface ProgresoUsuario {
+export interface ProgresoUsuario {
     rango: TipoNiveles;
     puntosConstantes: number;
     nivelActual: number;
     imgNivelActual: string;
 }
 
-interface EstadoAplicacion {
+export interface EstadoAplicacion {
     estado: EstadoUI;
     mensajeError?: string;
 }
